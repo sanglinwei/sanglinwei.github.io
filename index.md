@@ -11,6 +11,8 @@ He is working on fusing artificial intelligence and operation research for susta
 
 ## Recent News
 
+[Dec. 2026] Our paper "A Hybrid Data–Knowledge Driven Linear Power Flow Framework for Three-Phase Multilevel Distribution Network Formulation" was accepte by IEEE Transactions on Power Systems. Congrats to Jiacheng :-)
+
 [Nov. 2026] Our paper "Decentralized Learning-Enabled Distributed Coordination of Multi-Area Distribution Networks via Convex Surrogates" was accepted by was accepted by IEEE Transactions on Smart Grid. Congrats to JingZhao :-)
 
 [Nov. 2026] Our paper "Capturing Computility Behavior in Electricity Market Clearing via Convex Data-Center Surrogates" was accepted by IEEE Transactions on Energy Markets, Policy and Regulation. Congrats to Jingyi Liu :-)
